@@ -1,5 +1,7 @@
 Here is the slide for tree construction 
+
 https://www.bu.edu/pasi/files/2011/01/RioYokota2-07-0900.pdf
+
 https://www.bu.edu/pasi/materials/
 
 Step 1: Tree construction
